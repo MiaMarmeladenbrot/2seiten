@@ -2346,5 +2346,25 @@
   "translated_from": "Englischen",
   "translators": "Jasmin Humburg",
   "publisher_url": ""
+ },
+ "Buckeye|Patrick Ryan": {
+  "publisher": "park x ullstein",
+  "place": "Berlin",
+  "year": "2026",
+  "pages": 651,
+  "original_title": "",
+  "translated_from": "Englischen",
+  "translators": "Thomas Überhoff",
+  "publisher_url": "https://www.ullstein.de/werke/buckeye/hardcover/9783988160836"
+ },
+ "Popóm|Johanna Sebauer": {
+  "publisher": "DuMont Buchverlag",
+  "place": "Köln",
+  "year": "2026",
+  "pages": 224,
+  "original_title": "",
+  "translated_from": "",
+  "translators": "",
+  "publisher_url": "https://www.dumont-buchverlag.de/buch/johanna-sebauer-popom-9783755800798-t-7867"
  }
 }

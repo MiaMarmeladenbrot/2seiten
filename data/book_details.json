@@ -3,10 +3,10 @@
     "source": "Deutsche Nationalbibliothek, SRU-Schnittstelle (MARC21)",
     "endpoint": "https://services.dnb.de/sru/dnb",
     "note": "Klappentexte sind geschützte Verlagstexte — nur zum Bau des Suchindex verwenden, nicht anzeigen.",
-    "total": 230,
-    "with_blurb": 198,
-    "with_keywords": 219,
-    "with_isbn": 230
+    "total": 232,
+    "with_blurb": 200,
+    "with_keywords": 221,
+    "with_isbn": 232
   },
   "books": {
     "Tintenherz|Cornelia Funke": {
@@ -19013,6 +19013,194 @@
       "series": "",
       "record_count": 5,
       "fetched_at": "2026-11-03"
+    },
+    "Buckeye|Patrick Ryan": {
+      "dnb_title": "Buckeye",
+      "subtitle": "Roman",
+      "isbn": "9783988160836",
+      "isbn_candidates": [
+        "9783988160836",
+        "9783843739597"
+      ],
+      "blurb": "Ein Roman über das ersehnte Amerika, das verloren scheint In Bonhomie, einer Kleinstadt in Ohio, bestimmt wie überall der Zufall das Leben. 1945 sind alle Männer im Krieg – bis auf Cal, der wegen eines um einige Zentimeter verkürzten Beins daheim den Haushaltswarenladen seines Schwiegervaters schmeißt. Als Präsident Truman im Radio die Kapitulation der Deutschen verkündet, ist die schöne Margaret gerade bei ihm im Laden, und die beiden teilen im Freudentaumel einen Kuss. Aus diesem Moment entsteht eine Affäre, die lange abgekühlt ist, als ein kleiner Junge auf die Welt kommt und die Familien von Cal und Margaret für immer miteinander verbindet. Während das Land im Nachkriegsboom floriert, wächst in Bonhomie ein Geheimnis heran. Bis bei der Hundertjahrfeier der Stadt die Wahrheit mit dem Knall der Feuerwerkskörper ans Licht kommt.&#xa0;&#xa0; Ein Buch, das aus Leser:innen Bewohner seiner Welt macht, voller Lebendigkeit und Wärme, die von einem tiefen Verständnis der menschlichen Seele rührt.",
+      "keywords": [
+        "amerikanischer Roman",
+        "Kleinstadt",
+        "Mittlerer Westen",
+        "Familie",
+        "Zusammenhalt",
+        "Community",
+        "Nachbarschaft",
+        "Liebe",
+        "Geschichte",
+        "Kind",
+        "Ehe",
+        "50er Jahre",
+        "Land",
+        "Famile",
+        "Tom Hanks",
+        "Kastanie",
+        "amerikanischer Traum",
+        "Amerika",
+        "Europa",
+        "gossip",
+        "Kastanienbaum",
+        "Ohio",
+        "Anthony Doerr",
+        "Nostalgie",
+        "Beziehung",
+        "Traum",
+        "Generationen",
+        "Verbindung",
+        "Nähe",
+        "Geheimnis",
+        "Buckeye",
+        "Affäre",
+        "Elizabeth Strout",
+        "Ann Napolitano",
+        "Barbara Kingsolver",
+        "Great American Novel",
+        "Bestseller",
+        "New York Times"
+      ],
+      "thema": [
+        {
+          "code": "FB",
+          "label": "Belletristik: allgemein und literarisch"
+        },
+        {
+          "code": "FQ",
+          "label": "Zeitgenössische Lifestyle-Literatur"
+        },
+        {
+          "code": "FV",
+          "label": "Historischer Roman"
+        },
+        {
+          "code": "FXF",
+          "label": "Narrative theme: war and conflict"
+        },
+        {
+          "code": "FXN",
+          "label": "Erzählerisches Thema: Identität / Zugehörigkeit"
+        },
+        {
+          "code": "FT",
+          "label": "Generationenromane, Familiensagas"
+        },
+        {
+          "code": "FS",
+          "label": "Familienleben"
+        },
+        {
+          "code": "FBA",
+          "label": "Moderne und zeitgenössische Belletristik: allgemein und literarisch"
+        },
+        {
+          "code": "1KBB-US-M",
+          "label": "USA Mittlerer Westen"
+        },
+        {
+          "code": "3MPQM",
+          "label": "ca. 1950 bis ca. 1959"
+        },
+        {
+          "code": "3MPQS",
+          "label": "ca. 1960 bis ca. 1969"
+        }
+      ],
+      "genre": [
+        "Fiktionale Darstellung",
+        "Erzählende Literatur: Gegenwartsliteratur ab 1945"
+      ],
+      "publisher": "park x ullstein",
+      "place": "Berlin",
+      "published_year": "2026",
+      "pages": 651,
+      "original_title": "",
+      "original_language": "eng",
+      "translators": [
+        "Überhoff, Thomas"
+      ],
+      "publisher_url": "",
+      "series": "",
+      "record_count": 3,
+      "fetched_at": "2026-11-17"
+    },
+    "Popóm|Johanna Sebauer": {
+      "dnb_title": "Popóm",
+      "subtitle": "Roman",
+      "isbn": "9783755800798",
+      "isbn_candidates": [
+        "9783755800798",
+        "9783755812128"
+      ],
+      "blurb": "Seine Endzwanziger hat sich Hendrik Popom anders vorgestellt. Nichts will ihm so richtig gelingen. In seinem Agenturjob sitzt er seine Zeit ab, mit seiner Freundin lief es schon einmal besser, und dann ist da plötzlich dieser Mann – Popóm. Er ist fast doppelt so alt und dennoch weiß Hendrik: Dieser Mann bin ich. Zögerlich nähern sich die beiden einander an. Ihre Beziehung ist voller Rätsel, Zuneigung und Widerstände. Hendrik hofft, in seinem anderen Ich das zu finden, was ihm in seinem Leben fehlt – Halt und Zuversicht. Doch je stärker er sich an Popóm klammert, desto mehr weicht dieser zurück. Als er sich einer Kollegin anvertraut, begreift er, welch hohen Preis man zahlt, wenn man sich dem Leben entzieht. In ›Popóm‹ entfaltet sich das klassische Literaturmotiv des Doppelgängers vor der Kulisse einer immer unübersichtlicheren Gegenwart. Nach dem großen Erfolg ihres Debüts ›Nincshof‹ und der beim Bachmann-Wettbewerb mehrfach ausgezeichneten Kurzgeschichte ›Das Gurkerl‹ lotet Johanna Sebauer erneut die Grenzen zwischen Fiktion und Realität aus – leichtfüßig und mit feinem Humor.",
+      "keywords": [
+        "Philosophisch",
+        "Wer bin ich",
+        "Verlustängste",
+        "Gemeinschaft",
+        "Generationen",
+        "Werbeagentur",
+        "Doppelgänger",
+        "Literarischer Roman",
+        "Freundschaft",
+        "Sinn des Lebens",
+        "Sinnsuche",
+        "Arbeitsleben",
+        "Buch mit Pfeife",
+        "Gegenwartsliteratur",
+        "Bachmann Preisträgerin",
+        "Älter werden",
+        "Popóm",
+        "Sebauer",
+        "Johanna"
+      ],
+      "thema": [
+        {
+          "code": "FBA",
+          "label": "Moderne und zeitgenössische Belletristik: allgemein und literarisch"
+        },
+        {
+          "code": "FS",
+          "label": "Familienleben"
+        },
+        {
+          "code": "FU",
+          "label": "Belletristik: Humor"
+        },
+        {
+          "code": "FXM",
+          "label": "Belletristik: Themen, Stoffe, Motive: Seelenleben"
+        },
+        {
+          "code": "FXN",
+          "label": "Erzählerisches Thema: Identität / Zugehörigkeit"
+        },
+        {
+          "code": "1DFG-DE-V",
+          "label": "Nordwestdeutschland"
+        },
+        {
+          "code": "3MRBH",
+          "label": "ca. 2020 bis ca. 2029"
+        }
+      ],
+      "genre": [
+        "Erzählende Literatur: Gegenwartsliteratur ab 1945"
+      ],
+      "publisher": "DuMont Buchverlag",
+      "place": "Köln",
+      "published_year": "2026",
+      "pages": 224,
+      "original_title": "",
+      "original_language": "",
+      "translators": [],
+      "publisher_url": "",
+      "series": "",
+      "record_count": 3,
+      "fetched_at": "2026-11-17"
     }
   }
 }

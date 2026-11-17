@@ -11,6 +11,8 @@ each quote still appears in its episode's description.
 """
 
 QUOTES: dict[str, str | None] = {
+    'Popóm|Johanna Sebauer': 'Kann es eine Person zwei Mal geben? Im Buch von Johanna Seebauer lautet die Antwort: ja. Ihr Protagonist lernt seinen Doppelgänger kennen und damit auch sich selbst auf eine neue Weise.',
+    'Buckeye|Patrick Ryan': 'In "Buckeye" erfahren wir, wie ein Geheimnis zwei Familien im Laufe der Jahrzehnte miteinander verbindet. Und wir erleben, wie jede einzelne Figur mit ihren persönlichen Zweifeln kämpft.',
     'Sidekick|Sebastian Hotz': 'Ein Sidekick entführt den großen Fernsehstar. Das ist die Punchline im neuen Roman von Sebastian Hotz, in dem er sich mit einem Hauch von Übermut die Medienwelt vorknöpft.',
     'Yellowface|Rebecca F. Kuang': 'Der Bestseller von Rebecca F. Kuang bewegt sich nicht in der Medien-, sondern in der Literaturwelt. Es geht um ein geklautes Manuskript und die Frage, wer welche Geschichte erzählen darf.',
     'Alte Sorten|Ewald Arenz': "Zwei Frauen, die an unterschiedlichen Punkten im Leben stehen, lernen sich durch Zufall kennen und werden von Fremden zu Freundinnen. Dazu eine Menge Herbstgefühle und lauter alte Birnensorten, das ist der Kern von Ewald Arenz' Bestseller aus dem Jahr 2019.",
