@@ -1,3 +1,0 @@
-{
-  "rewrites": [{ "source": "/buch/:slug", "destination": "/index.html" }]
-}
