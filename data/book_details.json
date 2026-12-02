@@ -3,10 +3,10 @@
     "source": "Deutsche Nationalbibliothek, SRU-Schnittstelle (MARC21)",
     "endpoint": "https://services.dnb.de/sru/dnb",
     "note": "Klappentexte sind geschützte Verlagstexte — nur zum Bau des Suchindex verwenden, nicht anzeigen.",
-    "total": 232,
-    "with_blurb": 200,
-    "with_keywords": 221,
-    "with_isbn": 232
+    "total": 234,
+    "with_blurb": 202,
+    "with_keywords": 223,
+    "with_isbn": 234
   },
   "books": {
     "Tintenherz|Cornelia Funke": {
@@ -19201,6 +19201,173 @@
       "series": "",
       "record_count": 3,
       "fetched_at": "2026-11-17"
+    },
+    "Wackelkontakt|Wolf Haas": {
+      "dnb_title": "Wackelkontakt",
+      "subtitle": "Roman",
+      "isbn": "9783328113393",
+      "isbn_candidates": [
+        "9783328113393",
+        "9783446282728",
+        "9783446283619"
+      ],
+      "blurb": "Funkenschlagend und spannend bis zum finalen Kurzschluss – »der neue Wolf Haas ist ein Wunder. Bitte ganz unbedingt lesen.« Adam Soboczynski, Die Zeit Franz Escher wartet auf den Elektriker. Seine Steckdose hat einen Wackelkontakt. Um sich die Zeit zu vertreiben, liest er ein Buch über den Mafia-Kronzeugen Elio Russo. Elio sitzt im Gefängnis und wartet auf die Entlassung. Er hat so viele Leute verraten, dass er um sein Leben fürchtet. Aus Angst liegt er nachts wach und liest ein Buch. Es handelt von Franz Escher. Der wartet auf den Elektriker. Seine Steckdose hat einen Wackelkontakt. Wolf Haas' neuer Roman zündet ein erzählerisches Feuerwerk: Was beginnt wie zwei halbwegs übersichtliche Lebensgeschichten, verwirbelt sich zu einem schwindelerregenden Tanz — mit einem toten Handwerker, familiären Verstrickungen und vielen ungelösten Geheimnissen, funkenschlagend und spannend bis zum finalen Kurzschluss.",
+      "keywords": [
+        "österreich",
+        "lustig",
+        "lustige",
+        "buch",
+        "bücher",
+        "daniel kehlmann",
+        "tonio schachinger",
+        "humorvoll",
+        "bestseller",
+        "preis leipziger buchmesse shortlist",
+        "ironie",
+        "komik",
+        "witz",
+        "puzzle",
+        "mafia",
+        "kronzeuge",
+        "gefängnis",
+        "trauerredner",
+        "Italien",
+        "Postmodern",
+        "Wolf Haas"
+      ],
+      "thema": [
+        {
+          "code": "FBA",
+          "label": "Moderne und zeitgenössische Belletristik: allgemein und literarisch"
+        },
+        {
+          "code": "1DFA",
+          "label": "Österreich"
+        },
+        {
+          "code": "3MRB",
+          "label": "Erste Hälfte 21. Jahrhundert (ca. 2000 bis ca. 2050)"
+        },
+        {
+          "code": "FH",
+          "label": "Thriller / Spannung"
+        },
+        {
+          "code": "FQ",
+          "label": "Zeitgenössische Lifestyle-Literatur"
+        },
+        {
+          "code": "FU",
+          "label": "Belletristik: Humor"
+        },
+        {
+          "code": "FXD",
+          "label": "Belletristik: Themen, Stoffe, Motive: Liebe und Beziehungen"
+        },
+        {
+          "code": "JKVM",
+          "label": "Organisiertes Verbrechen"
+        },
+        {
+          "code": "1DFA-AT-W",
+          "label": "Wien"
+        },
+        {
+          "code": "1DFG-DE-V",
+          "label": "Nordwestdeutschland"
+        },
+        {
+          "code": "1DST",
+          "label": "Italien"
+        }
+      ],
+      "genre": [
+        "Fiktionale Darstellung",
+        "Erzählende Literatur: Gegenwartsliteratur ab 1945",
+        "Erzählende Literatur"
+      ],
+      "publisher": "Penguin Verlag",
+      "place": "München",
+      "published_year": "2026",
+      "pages": 238,
+      "original_title": "Wackelkontakt",
+      "original_language": "",
+      "translators": [],
+      "publisher_url": "https://www.penguin.de/ean/9783328113393",
+      "series": "",
+      "record_count": 3,
+      "fetched_at": "2026-12-02"
+    },
+    "Drei Kameradinnen|Shida Bazyar": {
+      "dnb_title": "Drei Kameradinnen",
+      "subtitle": "Roman",
+      "isbn": "9783462003543",
+      "isbn_candidates": [
+        "9783462003543",
+        "9783462319378",
+        "9783462052763"
+      ],
+      "blurb": "Shida Bazyar erzählt voller Wucht und Furor von den Spannungen und Ungeheuerlichkeiten der Gegenwart – und von drei jungen Frauen, die zusammenstehen, egal was kommt.&#xa0; Seit ihrer gemeinsamen Jugend in der Siedlung verbindet Hani, Kasih und Saya eine tiefe Freundschaft. Nach Jahren treffen die drei sich wieder, um ein paar Tage lang an die alten Zeiten anzuknüpfen. Doch egal ob über den Dächern der Stadt, auf der Bank vor dem Späti oder bei einer Hausbesetzerparty, immer wird deutlich, dass sie nicht abschütteln können, was jetzt so oft ihren Alltag bestimmt: die Blicke, die Sprüche, Hass und rechter Terror. Ihre Freundschaft aber gibt ihnen Halt. Bis eine dramatische Nacht alles ins Wanken bringt.&#xa0; »Drei Kameradinnen« ist ein aufwühlender, kompromissloser und berührender Roman über das außergewöhnliche Bündnis dreier junger Frauen – und über das einzige, das ein selbstbestimmtes Leben möglich macht in einer Gesellschaft, die keine Andersartigkeit duldet: bedingungslose Freundschaft.",
+      "keywords": [
+        "Freundschaft",
+        "Frauen-Freundschaft",
+        "Herkunft",
+        "Familie",
+        "Familiengeschichte",
+        "Diskriminierung",
+        "Ausgrenzung",
+        "Rassismus",
+        "Deutscher Buchpreis 2021",
+        "Longlist Deutscher Buchpreis",
+        "Rechtsruck",
+        "NSU",
+        "Brandanschlag",
+        "Feminismus",
+        "Sexismus",
+        "Vertrauen",
+        "Aufwachsen"
+      ],
+      "thema": [
+        {
+          "code": "FBA",
+          "label": "Moderne und zeitgenössische Belletristik"
+        },
+        {
+          "code": "FXP",
+          "label": "Belletristik: Themen, Stoffe, Motive: Politik"
+        },
+        {
+          "code": "FXS",
+          "label": "Belletristik: Themen, Stoffe, Motive: Soziales"
+        },
+        {
+          "code": "FXB",
+          "label": "Belletristik: Themen, Stoffe, Motive: Heranwachsen"
+        },
+        {
+          "code": "JBS",
+          "label": "Gesellschaftliche Gruppen und Identitäten"
+        },
+        {
+          "code": "1DFG",
+          "label": "Deutschland"
+        }
+      ],
+      "genre": [
+        "Fiktionale Darstellung",
+        "Erzählende Literatur: Gegenwartsliteratur ab 1945"
+      ],
+      "publisher": "Kiepenheuer & Witsch",
+      "place": "Köln",
+      "published_year": "2022",
+      "pages": 349,
+      "original_title": "",
+      "original_language": "",
+      "translators": [],
+      "publisher_url": "",
+      "series": "KiWi",
+      "record_count": 5,
+      "fetched_at": "2026-12-02"
     }
   }
 }

@@ -29,6 +29,13 @@ OUT_FILE = DATA_DIR / "books.json"
 # Extractions per episode, identified by GUID.
 # Format: GUID -> {topic, books: [(title, author, recommended_by, role)]}
 EXTRACTIONS: dict[str, dict] = {
+    "/e90177ff8108cd029c4f93853904d577": {
+        "topic": "Feuer",
+        "books": [
+            ("Wackelkontakt", "Wolf Haas", "Christine", "Hauptempfehlung"),
+            ("Drei Kameradinnen", "Shida Bazyar", "Mona", "Hauptempfehlung"),
+        ],
+    },
     "/9002a88b2e14a715c0155e75b7f7e86e": {
         "topic": "Zweifel",
         "books": [

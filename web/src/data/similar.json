@@ -1,13 +1,23 @@
 {
+ "Wackelkontakt|Wolf Haas": [
+  "Schwindel|Hengameh Yaghoobifarah",
+  "Verbrenn all meine Briefe|Alex Schulman",
+  "Ein Stadtmensch im Wald|H.D. Walden"
+ ],
+ "Drei Kameradinnen|Shida Bazyar": [
+  "Drei Wünsche|Laura Karasek",
+  "Institut für gute Mütter|Jessamine Chan",
+  "Die Wut, die bleibt|Mareike Fallwickl"
+ ],
  "Popóm|Johanna Sebauer": [
   "Frankie|Jochen Gutsch",
   "Der Mauersegler|Jasmin Schreiber",
-  "Die Einsamkeit der Primzahlen|Paolo Giordano"
+  "Wohnverwandtschaften|Isabel Bogdan"
  ],
  "Buckeye|Patrick Ryan": [
-  "Leonard und Paul|Rónán Hession",
   "Wohnverwandtschaften|Isabel Bogdan",
-  "Der Einsiedlersommer|Anne Sverdrup-Thygeson"
+  "Der Einsiedlersommer|Anne Sverdrup-Thygeson",
+  "Geordnete Verhältnisse|Lana Lux"
  ],
  "Sidekick|Sebastian Hotz": [
   "Nackt über Berlin|Axel Ranisch",
@@ -16,8 +26,8 @@
  ],
  "Yellowface|Rebecca F. Kuang": [
   "Lügen über meine Mutter|Daniela Dröscher",
-  "Schlupfwinkel|Friedrich Ani",
-  "Kochen im falschen Jahrhundert|Teresa Präauer"
+  "Bei euch ist es immer so unheimlich still|Alena Schröder",
+  "Schlupfwinkel|Friedrich Ani"
  ],
  "Alte Sorten|Ewald Arenz": [
   "Tage im warmen Licht|Kristina Pfister",
@@ -26,8 +36,8 @@
  ],
  "Ein unerhörter Wunsch|Ann Packer": [
   "Bleib|Adeline Dieudonné",
-  "Uhren gibt es nicht mehr|André Heller",
-  "Schnell leben|Brigitte Giraud"
+  "Schnell leben|Brigitte Giraud",
+  "Uhren gibt es nicht mehr|André Heller"
  ],
  "Yester Year|Caro Claire Burke": [
   "Ich bleibe hier|Marco Balzano",
@@ -35,9 +45,9 @@
   "Die schönste Version|Ruth-Maria Thomas"
  ],
  "Broder|Dörte Hansen": [
-  "Die Eismacher|Ernest van der Kwast",
-  "Die schönste Version|Ruth-Maria Thomas",
-  "Das Eisschloss|Tarjei Vesaas"
+  "Verbrenn all meine Briefe|Alex Schulman",
+  "Das Eisschloss|Tarjei Vesaas",
+  "Bei euch ist es immer so unheimlich still|Alena Schröder"
  ],
  "All die Farben, all das Licht|Cora Wucherer": [
   "Bis ich wieder atmen konnte|Lorenzo Amurri",
@@ -47,41 +57,41 @@
  "Wohnverwandtschaften|Isabel Bogdan": [
   "Buckeye|Patrick Ryan",
   "Sonnenhang|Kathrin Weßling",
-  "Die Namen|Florence Knapp"
+  "Popóm|Johanna Sebauer"
  ],
  "Der Einsiedlersommer|Anne Sverdrup-Thygeson": [
-  "Tage im warmen Licht|Kristina Pfister",
   "Das Eisschloss|Tarjei Vesaas",
-  "Buckeye|Patrick Ryan"
+  "Tage im warmen Licht|Kristina Pfister",
+  "Sieben Tage Sommer|Thommie Bayer"
  ],
  "Die Bagage|Monika Helfer": [
   "Der Papierpalast|Miranda Cowley Heller",
   "Lügen über meine Mutter|Daniela Dröscher",
-  "Léon und Louise|Alex Capus"
+  "Der Geschmack von Apfelkernen|Katharina Hagena"
  ],
  "Ilaria|Gabriella Zalapi": [
   "Die Bagage|Monika Helfer",
   "Der Geschmack von Apfelkernen|Katharina Hagena",
-  "Lügen über meine Mutter|Daniela Dröscher"
+  "Issa|Mirrianne Mahn"
  ],
  "Fünf Tage im Licht|Rhiannon Lucy Cosslett": [
   "Tage im warmen Licht|Kristina Pfister",
   "Miroloi|Karen Köhler",
-  "Die anhaltende Suche nach Glück|Géraldine Dalban-Moreynas"
+  "Peggy|Rebecca Godfrey & Leslie Jamison"
  ],
  "Tintenherz|Cornelia Funke": [
   "Sommernachtserwachen|Meg Rosoff",
   "Power|Verena Güntner",
-  "Lügen über meine Mutter|Daniela Dröscher"
+  "Der Papierpalast|Miranda Cowley Heller"
  ],
  "Achtsam morden|Carsten Dusse": [
+  "Popóm|Johanna Sebauer",
   "Frankie|Jochen Gutsch",
-  "Auf gefährlich sanfte Art|Antoine Laurain",
   "Das Geräusch einer Schnecke beim Essen|Elisabeth Tova Bailey"
  ],
  "Hotel Laguna|Alexander Gorkow": [
-  "Dunkelgrün fast schwarz|Mareike Fallwickl",
   "Sieben Tage Sommer|Thommie Bayer",
+  "Dunkelgrün fast schwarz|Mareike Fallwickl",
   "Die Anomalie|Hervé Le Tellier"
  ],
  "Grand Hotel Avalon|Maggie Stiefvater": [
@@ -95,9 +105,9 @@
   "Tage in Cape May|Chip Cheek"
  ],
  "Seemann vom Siebener|Arno Frank": [
-  "Damals im Sommer|Florian Gottschick",
-  "Ostende|Volker Weidermann",
-  "Der Einsiedlersommer|Anne Sverdrup-Thygeson"
+  "Nach Mattias|Peter Zantingh",
+  "Der Einsiedlersommer|Anne Sverdrup-Thygeson",
+  "Ostende|Volker Weidermann"
  ],
  "Das Sommerbuch|Tove Jansson": [
   "Das Eisschloss|Tarjei Vesaas",
@@ -106,8 +116,8 @@
  ],
  "Träume aus Salz|Anika Landsteiner": [
   "Herz auf Eis|Isabelle Autissier",
-  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker",
-  "Tage in Cape May|Chip Cheek"
+  "Tage in Cape May|Chip Cheek",
+  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker"
  ],
  "Der alte Mann und das Meer|Ernest Hemingway": [
   "Sieben Tage Sommer|Thommie Bayer",
@@ -115,19 +125,19 @@
   "Der letzte Satz|Robert Seethaler"
  ],
  "Angerichtet|Herman Koch": [
-  "Verbrenn all meine Briefe|Alex Schulman",
   "So, und jetzt kommst du|Arno Frank",
-  "Ein Tisch am Fenster|Vincent Moissonnier"
+  "Ein Tisch am Fenster|Vincent Moissonnier",
+  "Verbrenn all meine Briefe|Alex Schulman"
  ],
  "Alle meine Mütter|Lena Gorelik": [
-  "Wenn die Kraniche nach Süden ziehen|Lisa Ridzén",
-  "Kleine Monster|Jessica Lind",
-  "Königin außer Dienst|Martine Bijl"
+  "Der Einsiedlersommer|Anne Sverdrup-Thygeson",
+  "Bleib|Adeline Dieudonné",
+  "Wenn die Kraniche nach Süden ziehen|Lisa Ridzén"
  ],
  "Salz auf unserer Haut|Benoîte Groult": [
   "Bleib|Adeline Dieudonné",
   "Die schönste Version|Ruth-Maria Thomas",
-  "Bevor wir uns vergessen|Éliette Abécassis"
+  "An Liebe stirbst du nicht|Géraldine Dalban-Moreynas"
  ],
  "Unter Wasser|Tara Menon": [
   "Dschungel|Friedemann Karig",
@@ -136,47 +146,47 @@
  ],
  "Ultramarin|Ann-Christin Kumm": [
   "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker",
-  "Sieben Tage Sommer|Thommie Bayer",
+  "Lügen über meine Mutter|Daniela Dröscher",
   "Die Bagage|Monika Helfer"
  ],
  "Lügen über meine Mutter|Daniela Dröscher": [
   "Der Papierpalast|Miranda Cowley Heller",
-  "Léon und Louise|Alex Capus",
-  "Die Bagage|Monika Helfer"
+  "Kochen im falschen Jahrhundert|Teresa Präauer",
+  "Léon und Louise|Alex Capus"
  ],
  "Herkunft|Saša Stanišić": [
   "Zauber der Stille|Florian Illies",
   "Der letzte Satz|Robert Seethaler",
-  "Der Papierpalast|Miranda Cowley Heller"
+  "Ostende|Volker Weidermann"
  ],
  "Dann schlaf auch du|Leila Slimani": [
-  "Leonard und Paul|Rónán Hession",
   "Eine Frau am Telefon|Carole Fives",
-  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker"
+  "Leonard und Paul|Rónán Hession",
+  "23 Uhr 12|Adeline Dieudonné"
  ],
  "Die Anomalie|Hervé Le Tellier": [
   "Der Erdspiegel|Andrea Maria Schenkel",
   "Sieben Tage Sommer|Thommie Bayer",
-  "23 Uhr 12|Adeline Dieudonné"
+  "Nächsten Sommer|Edgar Rai"
  ],
  "Männer|Johanna Adorján": [
   "Leonard und Paul|Rónán Hession",
   "Schwindel|Hengameh Yaghoobifarah",
-  "Frankie|Jochen Gutsch"
+  "Schrei mich bitte nicht so an!|Miriam Wurster"
  ],
  "Mein Freund Rilke|Melanie Garanin": [
-  "Schrei mich bitte nicht so an!|Miriam Wurster",
   "Leonard und Paul|Rónán Hession",
-  "Salz auf unserer Haut|Benoîte Groult"
+  "Schrei mich bitte nicht so an!|Miriam Wurster",
+  "Das Ministerium der Zeit|Kaliane Bradley"
  ],
  "Let's talk about feelings|Leif Randt": [
   "Ostende|Volker Weidermann",
-  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker",
-  "Sieben Tage Sommer|Thommie Bayer"
+  "Sieben Tage Sommer|Thommie Bayer",
+  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker"
  ],
  "Einatmen. Ausatmen|Maxim Leo": [
-  "Wir werden jung sein|Maxim Leo",
   "Der Held vom Bahnhof Friedrichstraße|Maxim Leo",
+  "Wir werden jung sein|Maxim Leo",
   "Salz auf unserer Haut|Benoîte Groult"
  ],
  "Es ist hell und draußen dreht sich die Welt|Dita Zipfel": [
@@ -186,13 +196,13 @@
  ],
  "Eine Hymne an das Leben|Gisèle Pelicot": [
   "Salz auf unserer Haut|Benoîte Groult",
-  "Miroloi|Karen Köhler",
-  "Scham|Inès Bayard"
+  "Scham|Inès Bayard",
+  "Miroloi|Karen Köhler"
  ],
  "Wir Freitagsmänner|Hans-Gerd Raeth": [
   "Tage im warmen Licht|Kristina Pfister",
-  "Kleine Probleme|Nele Pollatschek",
-  "Die schönste Version|Ruth-Maria Thomas"
+  "Sieben Tage Sommer|Thommie Bayer",
+  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker"
  ],
  "Das Leben ist eins der Härtesten|Giulia Becker": [
   "Ultramarin|Ann-Christin Kumm",
@@ -201,18 +211,18 @@
  ],
  "Die Namen|Florence Knapp": [
   "Wohnverwandtschaften|Isabel Bogdan",
-  "Im Leben nebenan|Anne Sauer",
-  "Vielleicht ist die Liebe so|Katja Früh"
+  "Popóm|Johanna Sebauer",
+  "Bevor wir uns vergessen|Éliette Abécassis"
  ],
  "Frankie|Jochen Gutsch": [
+  "Popóm|Johanna Sebauer",
   "Das Geräusch einer Schnecke beim Essen|Elisabeth Tova Bailey",
-  "Leonard und Paul|Rónán Hession",
-  "Marianengraben|Jasmin Schreiber"
+  "Haha Heartbreak|Olivia Kuderewski"
  ],
  "Wenn die Kraniche nach Süden ziehen|Lisa Ridzén": [
-  "Bleib|Adeline Dieudonné",
   "Fremde Federn|Alina Lindermuth",
-  "Drei Meter Dreißig|Jaqueline Scheiber"
+  "Bleib|Adeline Dieudonné",
+  "Schnell leben|Brigitte Giraud"
  ],
  "Im Leben nebenan|Anne Sauer": [
   "Die Wut, die bleibt|Mareike Fallwickl",
@@ -221,8 +231,8 @@
  ],
  "Monstergott|Caroline Schmitt": [
   "Die Einsamkeit der Primzahlen|Paolo Giordano",
-  "Drei Meter Dreißig|Jaqueline Scheiber",
-  "Augustblau|Deborah Levy"
+  "Augustblau|Deborah Levy",
+  "Drei Meter Dreißig|Jaqueline Scheiber"
  ],
  "Der Held vom Bahnhof Friedrichstraße|Maxim Leo": [
   "Sirius|Jonathan Crown",
@@ -232,7 +242,7 @@
  "Die Wolkengucker|Kristina Fritz": [
   "Kleine Monster|Jessica Lind",
   "Mir geht's gut, wenn nicht heute dann morgen|Dirk Stermann",
-  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker"
+  "Vergiss mich|Alex Schulman"
  ],
  "Der letzte Sommer der Tauben|Abbas Khider": [
   "Mir geht's gut, wenn nicht heute dann morgen|Dirk Stermann",
@@ -242,36 +252,36 @@
  "Ein Tisch am Fenster|Vincent Moissonnier": [
   "Zusammen sind wir wundervoll|Marina Kirschner",
   "Weltalltage|Paula Fürstenberg",
-  "Damals im Sommer|Florian Gottschick"
+  "Ein Stadtmensch im Wald|H.D. Walden"
  ],
  "Kochen im falschen Jahrhundert|Teresa Präauer": [
-  "Sieben Tage Sommer|Thommie Bayer",
+  "Der Papierpalast|Miranda Cowley Heller",
   "Lügen über meine Mutter|Daniela Dröscher",
-  "Die Eismacher|Ernest van der Kwast"
+  "Léon und Louise|Alex Capus"
  ],
  "Schlupfwinkel|Friedrich Ani": [
   "Der letzte Satz|Robert Seethaler",
-  "Lügen über meine Mutter|Daniela Dröscher",
-  "Sieben Tage Sommer|Thommie Bayer"
+  "Toxic Man|Frédéric Schwilden",
+  "Lügen über meine Mutter|Daniela Dröscher"
  ],
  "Die Ausweichschule|Kaleb Erdmann": [
   "Ostende|Volker Weidermann",
-  "Sieben Tage Sommer|Thommie Bayer",
-  "Zauber der Stille|Florian Illies"
+  "Zauber der Stille|Florian Illies",
+  "Sieben Tage Sommer|Thommie Bayer"
  ],
  "Nur für Mitglieder|Thorsten Nagelschmidt": [
-  "Verflixte Festtage|Kati Hertzsch",
-  "Schweig!|Judith Merchant",
-  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker"
+  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker",
+  "Ilaria|Gabriella Zalapi",
+  "Der alte Mann und der Bär|Janosch"
  ],
  "Vielleicht ist die Liebe so|Katja Früh": [
-  "Kleine Monster|Jessica Lind",
-  "Auszeit|Hannah Lühmann",
-  "Alle meine Mütter|Lena Gorelik"
+  "Alle meine Mütter|Lena Gorelik",
+  "Marianengraben|Jasmin Schreiber",
+  "Drei Meter Dreißig|Jaqueline Scheiber"
  ],
  "Das kleine Haus am Sonnenhang|Alex Capus": [
   "Das Leben ist eins der Härtesten|Giulia Becker",
-  "Mitternachtsschwimmer|Roisin Maguire",
+  "Popóm|Johanna Sebauer",
   "Fremde Federn|Alina Lindermuth"
  ],
  "Wedding People|Alison Espach": [
@@ -286,7 +296,7 @@
  ],
  "1000 letzte Dates|Anna Dushime": [
   "Haha Heartbreak|Olivia Kuderewski",
-  "An Liebe stirbst du nicht|Géraldine Dalban-Moreynas",
+  "Sonnenhang|Kathrin Weßling",
   "Der Einsiedlersommer|Anne Sverdrup-Thygeson"
  ],
  "Fallers große Liebe|Thommie Bayer": [
@@ -296,13 +306,13 @@
  ],
  "Tigermilch|Stefanie de Velasco": [
   "Nicht von dieser Welt|Michael Ebert",
-  "Das dritte Licht|Claire Keegan",
-  "Buckeye|Patrick Ryan"
+  "Die Unvollkommenheit der Liebe|Elizabeth Strout",
+  "Die Frau, die nicht alterte|Grégoire Delacourt"
  ],
  "Tage im warmen Licht|Kristina Pfister": [
   "Der Einsiedlersommer|Anne Sverdrup-Thygeson",
   "Fünf Tage im Licht|Rhiannon Lucy Cosslett",
-  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker"
+  "Sonnenhang|Kathrin Weßling"
  ],
  "Nach Mattias|Peter Zantingh": [
   "Lempi, das heißt Liebe|Minna Rytisalo",
@@ -317,22 +327,22 @@
  "Gym|Verena Keßler": [
   "Super, und dir?|Kathrin Weßling",
   "Gruber geht|Doris Knecht",
-  "Nullzeit|Juli Zeh"
+  "Achtsam morden|Carsten Dusse"
  ],
  "Marianengraben|Jasmin Schreiber": [
   "Ultramarin|Ann-Christin Kumm",
-  "Frankie|Jochen Gutsch",
-  "Nils. Von Tod und Wut. Und von Mut|Melanie Garanin"
+  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker",
+  "Frankie|Jochen Gutsch"
  ],
  "Auf gefährlich sanfte Art|Antoine Laurain": [
-  "Scham|Inès Bayard",
   "Die Einsamkeit der Primzahlen|Paolo Giordano",
-  "Das Geräusch einer Schnecke beim Essen|Elisabeth Tova Bailey"
+  "Scham|Inès Bayard",
+  "Die Frau, die nicht alterte|Grégoire Delacourt"
  ],
  "Alle meine Wünsche|Grégoire Delacourt": [
-  "Melody|Martin Suter",
   "Der Mauersegler|Jasmin Schreiber",
-  "Die Perfektionen|Vincenzo Latronico"
+  "Melody|Martin Suter",
+  "Sieben Tage Sommer|Thommie Bayer"
  ],
  "Die Falle|Melanie Raabe": [
   "Scham|Inès Bayard",
@@ -342,12 +352,12 @@
  "Der Geschmack von Apfelkernen|Katharina Hagena": [
   "Der Papierpalast|Miranda Cowley Heller",
   "Lügen über meine Mutter|Daniela Dröscher",
-  "Die Bagage|Monika Helfer"
+  "Kochen im falschen Jahrhundert|Teresa Präauer"
  ],
  "Nonna|Thomas de Padova": [
   "Bei euch ist es immer so unheimlich still|Alena Schröder",
-  "Der Einsiedlersommer|Anne Sverdrup-Thygeson",
-  "Man kann auch in die Höhe fallen|Joachim Meyerhoff"
+  "Sieben Tage Sommer|Thommie Bayer",
+  "Der Einsiedlersommer|Anne Sverdrup-Thygeson"
  ],
  "Nachts|Mercedes Lauenstein": [
   "Sonnenhang|Kathrin Weßling",
@@ -355,8 +365,8 @@
   "Tage im warmen Licht|Kristina Pfister"
  ],
  "Die Karte meiner Träume|Reif Larsen": [
-  "Das größere Wunder|Thomas Glavinic",
   "Der Held vom Bahnhof Friedrichstraße|Maxim Leo",
+  "Das größere Wunder|Thomas Glavinic",
   "Mr. Parnassus Heim für magisch Begabte|T.J. Klune"
  ],
  "Damals im Sommer|Florian Gottschick": [
@@ -365,14 +375,14 @@
   "Ein Stadtmensch im Wald|H.D. Walden"
  ],
  "Ein Ende und ein Anfang|Oliver Hilmes": [
-  "Bei euch ist es immer so unheimlich still|Alena Schröder",
-  "Ich bleibe hier|Marco Balzano",
-  "Verbrenn all meine Briefe|Alex Schulman"
+  "Verbrenn all meine Briefe|Alex Schulman",
+  "1933 war ein schlimmes Jahr|John Fante",
+  "Ich bleibe hier|Marco Balzano"
  ],
  "Drei Meter Dreißig|Jaqueline Scheiber": [
-  "Das Geräusch einer Schnecke beim Essen|Elisabeth Tova Bailey",
-  "In einen Stern|Puk Qvortrup",
-  "Beschreibung einer Krabbenwanderung|Karosh Taha"
+  "Sieben Tage Sommer|Thommie Bayer",
+  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker",
+  "Sonnenhang|Kathrin Weßling"
  ],
  "Vergiss mich|Alex Schulman": [
   "Kleine Monster|Jessica Lind",
@@ -380,8 +390,8 @@
   "Marianengraben|Jasmin Schreiber"
  ],
  "Mr. Parnassus Heim für magisch Begabte|T.J. Klune": [
-  "Draußen feiern die Leute|Sven Pfizenmaier",
   "Achtsam morden|Carsten Dusse",
+  "Draußen feiern die Leute|Sven Pfizenmaier",
   "Novecento|Alessandro Baricco"
  ],
  "Der Bademeister ohne Himmel|Petra Pellini": [
@@ -391,28 +401,28 @@
  ],
  "Uhren gibt es nicht mehr|André Heller": [
   "Sonnenhang|Kathrin Weßling",
-  "Schnell leben|Brigitte Giraud",
-  "Ein unerhörter Wunsch|Ann Packer"
+  "Die Ehefrau|Meg Wolitzer",
+  "Schnell leben|Brigitte Giraud"
  ],
  "Das Ministerium der Zeit|Kaliane Bradley": [
-  "Bei euch ist es immer so unheimlich still|Alena Schröder",
+  "Tage in Cape May|Chip Cheek",
   "Verbrenn all meine Briefe|Alex Schulman",
   "Bis ich wieder atmen konnte|Lorenzo Amurri"
  ],
  "Das Palais muss brennen|Mercedes Spannagel": [
   "Beschreibung einer Krabbenwanderung|Karosh Taha",
-  "Die schönste Version|Ruth-Maria Thomas",
-  "Noch mal von vorne|Dana von Suffrin"
+  "Sommer wie Winter|Judith Taschler",
+  "Die schönste Version|Ruth-Maria Thomas"
  ],
  "Montauk|Max Frisch": [
-  "Weltalltage|Paula Fürstenberg",
   "Ein Tisch am Fenster|Vincent Moissonnier",
+  "Weltalltage|Paula Fürstenberg",
   "Das größere Wunder|Thomas Glavinic"
  ],
  "Die anhaltende Suche nach Glück|Géraldine Dalban-Moreynas": [
   "Salz auf unserer Haut|Benoîte Groult",
   "All das zu verlieren|Leila Slimani",
-  "Auszeit|Hannah Lühmann"
+  "So reich wie der König|Abigail Assor"
  ],
  "Die Ehefrau|Meg Wolitzer": [
   "Schnell leben|Brigitte Giraud",
@@ -420,29 +430,29 @@
   "Sonnenhang|Kathrin Weßling"
  ],
  "Nackt über Berlin|Axel Ranisch": [
-  "Nur vom Weltraum aus ist die Erde blau|Björn Stephan",
   "Sidekick|Sebastian Hotz",
-  "Sommer wie Winter|Judith Taschler"
+  "Nur vom Weltraum aus ist die Erde blau|Björn Stephan",
+  "Im Wasser sind wir schwerelos|Tomasz Jedrowski"
  ],
  "Peggy|Rebecca Godfrey & Leslie Jamison": [
   "Scham|Inès Bayard",
   "Die Frau, die nicht alterte|Grégoire Delacourt",
-  "Die Wut, die bleibt|Mareike Fallwickl"
+  "Fünf Tage im Licht|Rhiannon Lucy Cosslett"
  ],
  "Sonnenhang|Kathrin Weßling": [
   "Die Frau, die nicht alterte|Grégoire Delacourt",
-  "Der Bademeister ohne Himmel|Petra Pellini",
-  "Drei Meter Dreißig|Jaqueline Scheiber"
+  "Drei Meter Dreißig|Jaqueline Scheiber",
+  "Uhren gibt es nicht mehr|André Heller"
  ],
  "Kirschblüten: Hanami|Doris Dörrie": [
   "Pandatage|James Gould-Bourn",
   "Verbrenn all meine Briefe|Alex Schulman",
-  "Schwindel|Hengameh Yaghoobifarah"
+  "Die Einsamkeit der Primzahlen|Paolo Giordano"
  ],
  "Die Partie seines Lebens|Walter Tevis": [
   "1933 war ein schlimmes Jahr|John Fante",
   "Sirius|Jonathan Crown",
-  "Der alte Mann und das Meer|Ernest Hemingway"
+  "Sieben Tage Sommer|Thommie Bayer"
  ],
  "Dschungel|Friedemann Karig": [
   "Unter Wasser|Tara Menon",
@@ -451,13 +461,13 @@
  ],
  "Schwindel|Hengameh Yaghoobifarah": [
   "Verbrenn all meine Briefe|Alex Schulman",
-  "Die Einsamkeit der Primzahlen|Paolo Giordano",
-  "Scham|Inès Bayard"
+  "Wackelkontakt|Wolf Haas",
+  "Die Einsamkeit der Primzahlen|Paolo Giordano"
  ],
  "Noch mal von vorne|Dana von Suffrin": [
-  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker",
   "Wenn die Kraniche nach Süden ziehen|Lisa Ridzén",
-  "Das Palais muss brennen|Mercedes Spannagel"
+  "Wohnverwandtschaften|Isabel Bogdan",
+  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker"
  ],
  "Sieben Tage Sommer|Thommie Bayer": [
   "Kochen im falschen Jahrhundert|Teresa Präauer",
@@ -471,33 +481,33 @@
  ],
  "Mitternachtsschwimmer|Roisin Maguire": [
   "Ultramarin|Ann-Christin Kumm",
-  "Unter Wasser|Tara Menon",
-  "Sieben Tage Sommer|Thommie Bayer"
+  "Sieben Tage Sommer|Thommie Bayer",
+  "Das finstere Tal|Thomas Willmann"
  ],
  "Ostende|Volker Weidermann": [
   "Sieben Tage Sommer|Thommie Bayer",
   "Der letzte Satz|Robert Seethaler",
-  "Zauber der Stille|Florian Illies"
+  "Die schönste Version|Ruth-Maria Thomas"
  ],
  "23 Uhr 12|Adeline Dieudonné": [
   "Sieben Tage Sommer|Thommie Bayer",
-  "Der Erdspiegel|Andrea Maria Schenkel",
-  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker"
+  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker",
+  "Der Erdspiegel|Andrea Maria Schenkel"
  ],
  "Über den Fluss|Theresa Pleitner": [
   "Dschinns|Fatma Aydemir",
-  "Der Bademeister ohne Himmel|Petra Pellini",
+  "Geordnete Verhältnisse|Lana Lux",
   "Sonnenhang|Kathrin Weßling"
  ],
  "Das Eisschloss|Tarjei Vesaas": [
   "Die schönste Version|Ruth-Maria Thomas",
-  "Broder|Dörte Hansen",
-  "Der Einsiedlersommer|Anne Sverdrup-Thygeson"
+  "Der Einsiedlersommer|Anne Sverdrup-Thygeson",
+  "Verbrenn all meine Briefe|Alex Schulman"
  ],
  "Die Eismacher|Ernest van der Kwast": [
   "Kochen im falschen Jahrhundert|Teresa Präauer",
-  "Sieben Tage Sommer|Thommie Bayer",
-  "Bei euch ist es immer so unheimlich still|Alena Schröder"
+  "Bei euch ist es immer so unheimlich still|Alena Schröder",
+  "Der Papierpalast|Miranda Cowley Heller"
  ],
  "Alles wie immer|Shirley Jackson": [
   "Sonnenhang|Kathrin Weßling",
@@ -517,7 +527,7 @@
  "Verflixte Festtage|Kati Hertzsch": [
   "Verbrenn all meine Briefe|Alex Schulman",
   "Schlafes Bruder|Robert Schneider",
-  "Das Eisschloss|Tarjei Vesaas"
+  "Mein Jahr der Ruhe und Entspannung|Ottessa Moshfegh"
  ],
  "Barbara stirbt nicht|Alina Bronsky": [
   "Ein unerhörter Wunsch|Ann Packer",
@@ -530,13 +540,13 @@
   "Léon und Louise|Alex Capus"
  ],
  "Weltalltage|Paula Fürstenberg": [
+  "Verbrenn all meine Briefe|Alex Schulman",
   "Die schönste Version|Ruth-Maria Thomas",
-  "Alle sieben Wellen|Daniel Glattauer",
-  "Arbeit|Thorsten Nagelschmidt"
+  "Ein Stadtmensch im Wald|H.D. Walden"
  ],
  "Man kann auch in die Höhe fallen|Joachim Meyerhoff": [
-  "Seemann vom Siebener|Arno Frank",
   "Der Mauersegler|Jasmin Schreiber",
+  "Seemann vom Siebener|Arno Frank",
   "Vergiss mich|Alex Schulman"
  ],
  "Institut für gute Mütter|Jessamine Chan": [
@@ -557,7 +567,7 @@
  "Nur vom Weltraum aus ist die Erde blau|Björn Stephan": [
   "Bei euch ist es immer so unheimlich still|Alena Schröder",
   "Augustblau|Deborah Levy",
-  "Die Einsamkeit der Primzahlen|Paolo Giordano"
+  "Eierlikörtage|Hendrik Groen"
  ],
  "Die schönste Version|Ruth-Maria Thomas": [
   "Bei euch ist es immer so unheimlich still|Alena Schröder",
@@ -567,42 +577,42 @@
  "Die Himmelsrichtungen|Jo Lendle": [
   "Miroloi|Karen Köhler",
   "Peggy|Rebecca Godfrey & Leslie Jamison",
-  "So weit der Fluss uns trägt|Shelley Read"
+  "Beschreibung einer Krabbenwanderung|Karosh Taha"
  ],
  "Das größere Wunder|Thomas Glavinic": [
   "Der Mauersegler|Jasmin Schreiber",
   "Sirius|Jonathan Crown",
-  "Weltalltage|Paula Fürstenberg"
+  "Montauk|Max Frisch"
  ],
  "Kleine Monster|Jessica Lind": [
   "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker",
-  "Die Wolkengucker|Kristina Fritz",
-  "Buckeye|Patrick Ryan"
+  "Vergiss mich|Alex Schulman",
+  "Die Wolkengucker|Kristina Fritz"
  ],
  "Wunder|R.J. Palacio": [
   "Supergute Tage|Mark Haddon",
   "Kleine Monster|Jessica Lind",
-  "Wie man unsterblich wird|Sally Nicholls"
+  "Nicht von dieser Welt|Michael Ebert"
  ],
  "Draußen feiern die Leute|Sven Pfizenmaier": [
-  "Das Eisschloss|Tarjei Vesaas",
   "Die Einsamkeit der Primzahlen|Paolo Giordano",
-  "Buckeye|Patrick Ryan"
+  "Schwindel|Hengameh Yaghoobifarah",
+  "Nicht von dieser Welt|Michael Ebert"
  ],
  "Funny Girl|Anthony McCarten": [
-  "Draußen feiern die Leute|Sven Pfizenmaier",
   "Familiensache|Claire Lynch",
+  "Draußen feiern die Leute|Sven Pfizenmaier",
   "Eine Frau am Telefon|Carole Fives"
  ],
  "Schrei mich bitte nicht so an!|Miriam Wurster": [
   "Bei euch ist es immer so unheimlich still|Alena Schröder",
   "Schwindel|Hengameh Yaghoobifarah",
-  "Pandatage|James Gould-Bourn"
+  "Scham|Inès Bayard"
  ],
  "Müll|Wolf Haas": [
-  "Schlichte Wut|Davide Longo",
+  "Der Erdspiegel|Andrea Maria Schenkel",
   "Achtsam morden|Carsten Dusse",
-  "Der Erdspiegel|Andrea Maria Schenkel"
+  "Schlichte Wut|Davide Longo"
  ],
  "Nullzeit|Juli Zeh": [
   "Seemann vom Siebener|Arno Frank",
@@ -612,32 +622,32 @@
  "Vox|Nicholson Baker": [
   "Alle sieben Wellen|Daniel Glattauer",
   "Kleine Kratzer|Jane Campbell",
-  "Salz auf unserer Haut|Benoîte Groult"
+  "Tage in Cape May|Chip Cheek"
  ],
  "Vox|Christina Dalcher": [
-  "Scham|Inès Bayard",
+  "Die Frau, die nicht alterte|Grégoire Delacourt",
   "Kleine Kratzer|Jane Campbell",
   "Die Wut, die bleibt|Mareike Fallwickl"
  ],
  "Das Shaolin Prinzip|Bernhard Moestl": [
-  "Achtsam morden|Carsten Dusse",
+  "Sirius|Jonathan Crown",
   "Montauk|Max Frisch",
-  "Ein Tisch am Fenster|Vincent Moissonnier"
+  "Achtsam morden|Carsten Dusse"
  ],
  "Bleib|Adeline Dieudonné": [
   "Schnell leben|Brigitte Giraud",
   "Salz auf unserer Haut|Benoîte Groult",
-  "Wenn die Kraniche nach Süden ziehen|Lisa Ridzén"
+  "Ein unerhörter Wunsch|Ann Packer"
  ],
  "Nathalie küsst|David Foenkinos": [
-  "Salz auf unserer Haut|Benoîte Groult",
   "Miroloi|Karen Köhler",
-  "Tage in Cape May|Chip Cheek"
+  "Tage in Cape May|Chip Cheek",
+  "Salz auf unserer Haut|Benoîte Groult"
  ],
  "Power|Verena Güntner": [
   "Tintenherz|Cornelia Funke",
-  "Sommernachtserwachen|Meg Rosoff",
-  "Der Papierpalast|Miranda Cowley Heller"
+  "Der Papierpalast|Miranda Cowley Heller",
+  "Sommernachtserwachen|Meg Rosoff"
  ],
  "Nächsten Sommer|Edgar Rai": [
   "Tage in Cape May|Chip Cheek",
@@ -645,54 +655,54 @@
   "Bevor wir uns vergessen|Éliette Abécassis"
  ],
  "Gebrauchsanweisung fürs Zugreisen|Jaroslav Rudiš": [
-  "Die Eismacher|Ernest van der Kwast",
   "Kochen im falschen Jahrhundert|Teresa Präauer",
-  "Sieben Tage Sommer|Thommie Bayer"
+  "Die Eismacher|Ernest van der Kwast",
+  "Bei euch ist es immer so unheimlich still|Alena Schröder"
  ],
  "Léon und Louise|Alex Capus": [
-  "Lügen über meine Mutter|Daniela Dröscher",
   "Toxic Man|Frédéric Schwilden",
-  "Die Bagage|Monika Helfer"
+  "Kochen im falschen Jahrhundert|Teresa Präauer",
+  "Lügen über meine Mutter|Daniela Dröscher"
  ],
  "Trennungsroman|Anna Brüggemann": [
   "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker",
   "1000 letzte Dates|Anna Dushime",
-  "Lügen über meine Mutter|Daniela Dröscher"
+  "Sonnenhang|Kathrin Weßling"
  ],
  "Supergute Tage|Mark Haddon": [
   "Wunder|R.J. Palacio",
   "Kleine Monster|Jessica Lind",
-  "Die Einsamkeit der Primzahlen|Paolo Giordano"
+  "Draußen feiern die Leute|Sven Pfizenmaier"
  ],
  "Der Club|Takis Würger": [
   "Zauber der Stille|Florian Illies",
-  "Der Erdspiegel|Andrea Maria Schenkel",
+  "Lügen über meine Mutter|Daniela Dröscher",
   "Die Anomalie|Hervé Le Tellier"
  ],
  "Der Papierpalast|Miranda Cowley Heller": [
   "Lügen über meine Mutter|Daniela Dröscher",
   "Power|Verena Güntner",
-  "Die Bagage|Monika Helfer"
+  "Der Geschmack von Apfelkernen|Katharina Hagena"
  ],
  "City of Girls|Elizabeth Gilbert": [
   "Okaye Tage|Jenny Mustard",
-  "Tage im warmen Licht|Kristina Pfister",
-  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker"
+  "Fünf Tage im Licht|Rhiannon Lucy Cosslett",
+  "Tage im warmen Licht|Kristina Pfister"
  ],
  "Das Geräusch einer Schnecke beim Essen|Elisabeth Tova Bailey": [
   "Drei Meter Dreißig|Jaqueline Scheiber",
-  "Arbeit|Thorsten Nagelschmidt",
-  "Auf gefährlich sanfte Art|Antoine Laurain"
+  "Frankie|Jochen Gutsch",
+  "Arbeit|Thorsten Nagelschmidt"
  ],
  "60 Tage liegen|Dennis Freischlad": [
   "Das größere Wunder|Thomas Glavinic",
-  "Eierlikörtage|Hendrik Groen",
-  "Nur vom Weltraum aus ist die Erde blau|Björn Stephan"
+  "Nur vom Weltraum aus ist die Erde blau|Björn Stephan",
+  "Eierlikörtage|Hendrik Groen"
  ],
  "Hawaii|Cihan Acar": [
   "Sirius|Jonathan Crown",
   "Die Partie seines Lebens|Walter Tevis",
-  "Der Held vom Bahnhof Friedrichstraße|Maxim Leo"
+  "Mitternachtsschwimmer|Roisin Maguire"
  ],
  "Wir werden jung sein|Maxim Leo": [
   "Einatmen. Ausatmen|Maxim Leo",
@@ -706,33 +716,33 @@
  ],
  "Scham|Inès Bayard": [
   "Die Wut, die bleibt|Mareike Fallwickl",
-  "Die Einsamkeit der Primzahlen|Paolo Giordano",
-  "Schnell leben|Brigitte Giraud"
+  "Schnell leben|Brigitte Giraud",
+  "Die Einsamkeit der Primzahlen|Paolo Giordano"
  ],
  "Die Kobra von Kreuzberg|Michel Decar": [
   "Mir geht's gut, wenn nicht heute dann morgen|Dirk Stermann",
-  "So reich wie der König|Abigail Assor",
-  "Der letzte Sommer der Tauben|Abbas Khider"
+  "Der letzte Sommer der Tauben|Abbas Khider",
+  "So reich wie der König|Abigail Assor"
  ],
  "So, und jetzt kommst du|Arno Frank": [
-  "Der Mauersegler|Jasmin Schreiber",
   "Verbrenn all meine Briefe|Alex Schulman",
-  "Melody|Martin Suter"
+  "Melody|Martin Suter",
+  "Der Mauersegler|Jasmin Schreiber"
  ],
  "Der letzte Satz|Robert Seethaler": [
-  "Sieben Tage Sommer|Thommie Bayer",
-  "Lügen über meine Mutter|Daniela Dröscher",
-  "Kochen im falschen Jahrhundert|Teresa Präauer"
+  "Kochen im falschen Jahrhundert|Teresa Präauer",
+  "Der Papierpalast|Miranda Cowley Heller",
+  "Lügen über meine Mutter|Daniela Dröscher"
  ],
  "Augustblau|Deborah Levy": [
   "Die Einsamkeit der Primzahlen|Paolo Giordano",
   "Nur vom Weltraum aus ist die Erde blau|Björn Stephan",
-  "Bis ich wieder atmen konnte|Lorenzo Amurri"
+  "Beschreibung einer Krabbenwanderung|Karosh Taha"
  ],
  "Wie ich fälschte, log und Gutes tat|Thomas Klupp": [
   "Nackt über Berlin|Axel Ranisch",
-  "Wunder|R.J. Palacio",
-  "Hast du uns endlich gefunden|Edgar Selge"
+  "Achtsam morden|Carsten Dusse",
+  "Wunder|R.J. Palacio"
  ],
  "Abifeier|Eric Nil": [
   "Kurt|Sarah Kuttner",
@@ -741,18 +751,18 @@
  ],
  "In einen Stern|Puk Qvortrup": [
   "Schnell leben|Brigitte Giraud",
-  "Drei Meter Dreißig|Jaqueline Scheiber",
-  "Bevor wir uns vergessen|Éliette Abécassis"
+  "Bevor wir uns vergessen|Éliette Abécassis",
+  "Verbrenn all meine Briefe|Alex Schulman"
  ],
  "Kurt|Sarah Kuttner": [
-  "Abifeier|Eric Nil",
   "Buckeye|Patrick Ryan",
+  "Abifeier|Eric Nil",
   "So, und jetzt kommst du|Arno Frank"
  ],
  "Schlafes Bruder|Robert Schneider": [
   "Bis ich wieder atmen konnte|Lorenzo Amurri",
-  "Das Eisschloss|Tarjei Vesaas",
-  "Arbeit|Thorsten Nagelschmidt"
+  "Arbeit|Thorsten Nagelschmidt",
+  "Das Eisschloss|Tarjei Vesaas"
  ],
  "Mein Jahr der Ruhe und Entspannung|Ottessa Moshfegh": [
   "Bis ich wieder atmen konnte|Lorenzo Amurri",
@@ -762,12 +772,12 @@
  "Alle sieben Wellen|Daniel Glattauer": [
   "Miroloi|Karen Köhler",
   "Damals im Sommer|Florian Gottschick",
-  "Weltalltage|Paula Fürstenberg"
+  "All die Farben, all das Licht|Cora Wucherer"
  ],
  "Beschreibung einer Krabbenwanderung|Karosh Taha": [
   "Die Einsamkeit der Primzahlen|Paolo Giordano",
   "Bei euch ist es immer so unheimlich still|Alena Schröder",
-  "Drei Meter Dreißig|Jaqueline Scheiber"
+  "Verbrenn all meine Briefe|Alex Schulman"
  ],
  "Dschinns|Fatma Aydemir": [
   "Alle meine Mütter|Lena Gorelik",
@@ -775,24 +785,24 @@
   "Brüderchen|Clara Dupont-Monod"
  ],
  "Der größte Spaß, den wir je hatten|Claire Lombardo": [
-  "Verbrenn all meine Briefe|Alex Schulman",
   "Die Unvollkommenheit der Liebe|Elizabeth Strout",
+  "Verbrenn all meine Briefe|Alex Schulman",
   "Die Einsamkeit der Primzahlen|Paolo Giordano"
  ],
  "Sommer wie Winter|Judith Taschler": [
   "Die Einsamkeit der Primzahlen|Paolo Giordano",
   "Ich bleibe hier|Marco Balzano",
-  "Weltalltage|Paula Fürstenberg"
+  "Schlichte Wut|Davide Longo"
  ],
  "Der Mauersegler|Jasmin Schreiber": [
   "Die Einsamkeit der Primzahlen|Paolo Giordano",
-  "Und dann steht einer auf und öffnet das Fenster|Susann Pásztor",
-  "Schnell leben|Brigitte Giraud"
+  "Schnell leben|Brigitte Giraud",
+  "Und dann steht einer auf und öffnet das Fenster|Susann Pásztor"
  ],
  "Miroloi|Karen Köhler": [
   "Seltsame Blüten|Donal Ryan",
-  "Alle sieben Wellen|Daniel Glattauer",
-  "Die Einsamkeit der Primzahlen|Paolo Giordano"
+  "Die Einsamkeit der Primzahlen|Paolo Giordano",
+  "Alle sieben Wellen|Daniel Glattauer"
  ],
  "Die Unvollkommenheit der Liebe|Elizabeth Strout": [
   "Die Einsamkeit der Primzahlen|Paolo Giordano",
@@ -806,33 +816,33 @@
  ],
  "Die Wut, die bleibt|Mareike Fallwickl": [
   "Scham|Inès Bayard",
-  "Die Unvollkommenheit der Liebe|Elizabeth Strout",
-  "Miroloi|Karen Köhler"
+  "Die Frau, die nicht alterte|Grégoire Delacourt",
+  "Die Unvollkommenheit der Liebe|Elizabeth Strout"
  ],
  "So weit der Fluss uns trägt|Shelley Read": [
   "Miroloi|Karen Köhler",
   "Seltsame Blüten|Donal Ryan",
-  "Die anhaltende Suche nach Glück|Géraldine Dalban-Moreynas"
+  "Das Geräusch einer Schnecke beim Essen|Elisabeth Tova Bailey"
  ],
  "Schnell leben|Brigitte Giraud": [
-  "Scham|Inès Bayard",
   "In einen Stern|Puk Qvortrup",
+  "Scham|Inès Bayard",
   "Der Mauersegler|Jasmin Schreiber"
  ],
  "Ich bleibe hier|Marco Balzano": [
   "Sommer wie Winter|Judith Taschler",
-  "Ein Ende und ein Anfang|Oliver Hilmes",
-  "Miroloi|Karen Köhler"
+  "Miroloi|Karen Köhler",
+  "Ein Ende und ein Anfang|Oliver Hilmes"
  ],
  "All right. Good Night|Helgard Haug": [
   "Bis ich wieder atmen konnte|Lorenzo Amurri",
   "Verbrenn all meine Briefe|Alex Schulman",
-  "Bei euch ist es immer so unheimlich still|Alena Schröder"
+  "Nur vom Weltraum aus ist die Erde blau|Björn Stephan"
  ],
  "All das zu verlieren|Leila Slimani": [
-  "Die anhaltende Suche nach Glück|Géraldine Dalban-Moreynas",
   "Miroloi|Karen Köhler",
-  "Salz auf unserer Haut|Benoîte Groult"
+  "Die anhaltende Suche nach Glück|Géraldine Dalban-Moreynas",
+  "So reich wie der König|Abigail Assor"
  ],
  "Verbrenn all meine Briefe|Alex Schulman": [
   "Bei euch ist es immer so unheimlich still|Alena Schröder",
@@ -842,12 +852,12 @@
  "Hast du uns endlich gefunden|Edgar Selge": [
   "Sommer wie Winter|Judith Taschler",
   "Schlichte Wut|Davide Longo",
-  "Weltalltage|Paula Fürstenberg"
+  "Nackt über Berlin|Axel Ranisch"
  ],
  "Pandatage|James Gould-Bourn": [
   "Die Einsamkeit der Primzahlen|Paolo Giordano",
-  "Nicht von dieser Welt|Michael Ebert",
-  "Die Unvollkommenheit der Liebe|Elizabeth Strout"
+  "Die Unvollkommenheit der Liebe|Elizabeth Strout",
+  "Verbrenn all meine Briefe|Alex Schulman"
  ],
  "Nüchtern|Daniel Schreiber": [
   "Arbeit|Thorsten Nagelschmidt",
@@ -860,9 +870,9 @@
   "Nur vom Weltraum aus ist die Erde blau|Björn Stephan"
  ],
  "Mir geht's gut, wenn nicht heute dann morgen|Dirk Stermann": [
-  "Gittersee|Charlotte Gneuß",
   "Die Wolkengucker|Kristina Fritz",
-  "Ultramarin|Ann-Christin Kumm"
+  "Gittersee|Charlotte Gneuß",
+  "Drei Meter Dreißig|Jaqueline Scheiber"
  ],
  "Kleine Probleme|Nele Pollatschek": [
   "Mein Jahr der Ruhe und Entspannung|Ottessa Moshfegh",
@@ -870,9 +880,9 @@
   "Fremde Federn|Alina Lindermuth"
  ],
  "Drei Wünsche|Laura Karasek": [
+  "Drei Kameradinnen|Shida Bazyar",
   "Sonnenhang|Kathrin Weßling",
-  "Auszeit|Hannah Lühmann",
-  "Tage im warmen Licht|Kristina Pfister"
+  "Auszeit|Hannah Lühmann"
  ],
  "Bei euch ist es immer so unheimlich still|Alena Schröder": [
   "Verbrenn all meine Briefe|Alex Schulman",
@@ -882,12 +892,12 @@
  "Der Erdspiegel|Andrea Maria Schenkel": [
   "Die Anomalie|Hervé Le Tellier",
   "Sieben Tage Sommer|Thommie Bayer",
-  "Lügen über meine Mutter|Daniela Dröscher"
+  "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker"
  ],
  "Leonard und Paul|Rónán Hession": [
   "Haha Heartbreak|Olivia Kuderewski",
-  "Buckeye|Patrick Ryan",
-  "Das dritte Licht|Claire Keegan"
+  "Das dritte Licht|Claire Keegan",
+  "Verbrenn all meine Briefe|Alex Schulman"
  ],
  "Schweig!|Judith Merchant": [
   "Verflixte Festtage|Kati Hertzsch",
@@ -896,13 +906,13 @@
  ],
  "Nicht von dieser Welt|Michael Ebert": [
   "Die Einsamkeit der Primzahlen|Paolo Giordano",
-  "Verbrenn all meine Briefe|Alex Schulman",
-  "Die Unvollkommenheit der Liebe|Elizabeth Strout"
+  "Die Unvollkommenheit der Liebe|Elizabeth Strout",
+  "Verbrenn all meine Briefe|Alex Schulman"
  ],
  "Sein oder nicht sein|Klaus Pohl": [
   "Der Erdspiegel|Andrea Maria Schenkel",
   "Der Einsiedlersommer|Anne Sverdrup-Thygeson",
-  "Sommer wie Winter|Judith Taschler"
+  "City of Girls|Elizabeth Gilbert"
  ],
  "Zauber der Stille|Florian Illies": [
   "Lügen über meine Mutter|Daniela Dröscher",
@@ -910,14 +920,14 @@
   "Der letzte Satz|Robert Seethaler"
  ],
  "Die Perfektionen|Vincenzo Latronico": [
-  "Die anhaltende Suche nach Glück|Géraldine Dalban-Moreynas",
   "Bevor wir uns vergessen|Éliette Abécassis",
-  "Herz auf Eis|Isabelle Autissier"
+  "Die anhaltende Suche nach Glück|Géraldine Dalban-Moreynas",
+  "Im Wasser sind wir schwerelos|Tomasz Jedrowski"
  ],
  "Die Frau, die nicht alterte|Grégoire Delacourt": [
   "Kleine Kratzer|Jane Campbell",
-  "Sonnenhang|Kathrin Weßling",
-  "Die Wut, die bleibt|Mareike Fallwickl"
+  "Die Wut, die bleibt|Mareike Fallwickl",
+  "Sonnenhang|Kathrin Weßling"
  ],
  "Sirius|Jonathan Crown": [
   "Der Held vom Bahnhof Friedrichstraße|Maxim Leo",
@@ -926,18 +936,18 @@
  ],
  "Das Glück ist grau|Christopher McDougall": [
   "Frankie|Jochen Gutsch",
-  "Mitternachtsschwimmer|Roisin Maguire",
-  "Popóm|Johanna Sebauer"
+  "Popóm|Johanna Sebauer",
+  "Mitternachtsschwimmer|Roisin Maguire"
  ],
  "Der Hausmann|Wlada Kolosowa": [
+  "Melody|Martin Suter",
   "Geordnete Verhältnisse|Lana Lux",
-  "Beschreibung einer Krabbenwanderung|Karosh Taha",
-  "Melody|Martin Suter"
+  "Beschreibung einer Krabbenwanderung|Karosh Taha"
  ],
  "Über uns|Eshkol Nevo": [
-  "Mir geht's gut, wenn nicht heute dann morgen|Dirk Stermann",
+  "Melody|Martin Suter",
   "Schwindel|Hengameh Yaghoobifarah",
-  "Melody|Martin Suter"
+  "Mir geht's gut, wenn nicht heute dann morgen|Dirk Stermann"
  ],
  "Nils. Von Tod und Wut. Und von Mut|Melanie Garanin": [
   "Schnell leben|Brigitte Giraud",
@@ -946,13 +956,13 @@
  ],
  "Wie man unsterblich wird|Sally Nicholls": [
   "Schnell leben|Brigitte Giraud",
-  "Fremde Federn|Alina Lindermuth",
-  "Und dann steht einer auf und öffnet das Fenster|Susann Pásztor"
+  "Die Unvollkommenheit der Liebe|Elizabeth Strout",
+  "Das Geräusch einer Schnecke beim Essen|Elisabeth Tova Bailey"
  ],
  "Toxic Man|Frédéric Schwilden": [
+  "Der Papierpalast|Miranda Cowley Heller",
   "Léon und Louise|Alex Capus",
-  "Issa|Mirrianne Mahn",
-  "Lügen über meine Mutter|Daniela Dröscher"
+  "Issa|Mirrianne Mahn"
  ],
  "Gruber geht|Doris Knecht": [
   "Gym|Verena Keßler",
@@ -960,19 +970,19 @@
   "Der Mauersegler|Jasmin Schreiber"
  ],
  "Das finstere Tal|Thomas Willmann": [
+  "Sieben Tage Sommer|Thommie Bayer",
   "Gittersee|Charlotte Gneuß",
-  "Ultramarin|Ann-Christin Kumm",
-  "Die Bagage|Monika Helfer"
+  "Der Einsiedlersommer|Anne Sverdrup-Thygeson"
  ],
  "Herz auf Eis|Isabelle Autissier": [
-  "Träume aus Salz|Anika Landsteiner",
+  "Tage in Cape May|Chip Cheek",
   "Bevor wir uns vergessen|Éliette Abécassis",
-  "Tage in Cape May|Chip Cheek"
+  "Träume aus Salz|Anika Landsteiner"
  ],
  "Tage in Cape May|Chip Cheek": [
   "Bevor wir uns vergessen|Éliette Abécassis",
   "Nächsten Sommer|Edgar Rai",
-  "Salz auf unserer Haut|Benoîte Groult"
+  "Zusammen sind wir wundervoll|Marina Kirschner"
  ],
  "Kleine Kratzer|Jane Campbell": [
   "Verbrenn all meine Briefe|Alex Schulman",
@@ -981,18 +991,18 @@
  ],
  "Und dann steht einer auf und öffnet das Fenster|Susann Pásztor": [
   "Der Mauersegler|Jasmin Schreiber",
-  "Bis ich wieder atmen konnte|Lorenzo Amurri",
-  "Die Einsamkeit der Primzahlen|Paolo Giordano"
+  "Die Einsamkeit der Primzahlen|Paolo Giordano",
+  "Bis ich wieder atmen konnte|Lorenzo Amurri"
  ],
  "Fremde Federn|Alina Lindermuth": [
-  "Der Mauersegler|Jasmin Schreiber",
   "Die Einsamkeit der Primzahlen|Paolo Giordano",
-  "Wenn die Kraniche nach Süden ziehen|Lisa Ridzén"
+  "Der Mauersegler|Jasmin Schreiber",
+  "Sonnenhang|Kathrin Weßling"
  ],
  "Wovon ich rede, wenn ich vom Laufen rede|Haruki Murakami": [
-  "Das größere Wunder|Thomas Glavinic",
   "Ein Tisch am Fenster|Vincent Moissonnier",
-  "Gebrauchsanweisung fürs Zugreisen|Jaroslav Rudiš"
+  "Das größere Wunder|Thomas Glavinic",
+  "Das Ministerium der Zeit|Kaliane Bradley"
  ],
  "1933 war ein schlimmes Jahr|John Fante": [
   "Ein Ende und ein Anfang|Oliver Hilmes",
@@ -1001,28 +1011,28 @@
  ],
  "Gittersee|Charlotte Gneuß": [
   "Sieben Tage Sommer|Thommie Bayer",
-  "Kochen im falschen Jahrhundert|Teresa Präauer",
-  "Die Bagage|Monika Helfer"
+  "Ostende|Volker Weidermann",
+  "Mir geht's gut, wenn nicht heute dann morgen|Dirk Stermann"
  ],
  "Im Wasser sind wir schwerelos|Tomasz Jedrowski": [
   "An Liebe stirbst du nicht|Géraldine Dalban-Moreynas",
   "Geordnete Verhältnisse|Lana Lux",
-  "Verbrenn all meine Briefe|Alex Schulman"
+  "Die Einsamkeit der Primzahlen|Paolo Giordano"
  ],
  "Zusammen sind wir wundervoll|Marina Kirschner": [
+  "Tage in Cape May|Chip Cheek",
   "Bevor wir uns vergessen|Éliette Abécassis",
-  "Verbrenn all meine Briefe|Alex Schulman",
-  "Tage in Cape May|Chip Cheek"
+  "Ein Tisch am Fenster|Vincent Moissonnier"
  ],
  "Der Geschmack der Sehnsucht|Kim Thúy": [
-  "Verbrenn all meine Briefe|Alex Schulman",
   "Ein Tisch am Fenster|Vincent Moissonnier",
+  "Verbrenn all meine Briefe|Alex Schulman",
   "Kleine Kratzer|Jane Campbell"
  ],
  "Ein Stadtmensch im Wald|H.D. Walden": [
   "Weltalltage|Paula Fürstenberg",
-  "Arbeit|Thorsten Nagelschmidt",
-  "Damals im Sommer|Florian Gottschick"
+  "Damals im Sommer|Florian Gottschick",
+  "Wackelkontakt|Wolf Haas"
  ],
  "An der Grasnarbe|Mirjam Wittig": [
   "Power|Verena Güntner",
@@ -1030,8 +1040,8 @@
   "Lügen über meine Mutter|Daniela Dröscher"
  ],
  "Worauf wir hoffen|Fatima Farheen Mirza": [
-  "Bei euch ist es immer so unheimlich still|Alena Schröder",
   "Es ist hell und draußen dreht sich die Welt|Dita Zipfel",
+  "Bei euch ist es immer so unheimlich still|Alena Schröder",
   "Zwei vernünftige Erwachsene, die sich mal nackt gesehen haben|Anika Decker"
  ],
  "Brüderchen|Clara Dupont-Monod": [
@@ -1041,23 +1051,23 @@
  ],
  "Königin außer Dienst|Martine Bijl": [
   "Alle meine Mütter|Lena Gorelik",
-  "Wenn die Kraniche nach Süden ziehen|Lisa Ridzén",
-  "Mir geht's gut, wenn nicht heute dann morgen|Dirk Stermann"
+  "Mir geht's gut, wenn nicht heute dann morgen|Dirk Stermann",
+  "Wenn die Kraniche nach Süden ziehen|Lisa Ridzén"
  ],
  "Kukolka|Lana Lux": [
-  "Schwindel|Hengameh Yaghoobifarah",
+  "Die Einsamkeit der Primzahlen|Paolo Giordano",
   "Bei euch ist es immer so unheimlich still|Alena Schröder",
-  "Die Einsamkeit der Primzahlen|Paolo Giordano"
+  "Schwindel|Hengameh Yaghoobifarah"
  ],
  "So reich wie der König|Abigail Assor": [
   "Die anhaltende Suche nach Glück|Géraldine Dalban-Moreynas",
-  "Auszeit|Hannah Lühmann",
-  "All das zu verlieren|Leila Slimani"
+  "All das zu verlieren|Leila Slimani",
+  "Auszeit|Hannah Lühmann"
  ],
  "Melody|Martin Suter": [
   "Sieben Tage Sommer|Thommie Bayer",
   "Verbrenn all meine Briefe|Alex Schulman",
-  "Der Mauersegler|Jasmin Schreiber"
+  "Die Einsamkeit der Primzahlen|Paolo Giordano"
  ],
  "Das dritte Licht|Claire Keegan": [
   "Leonard und Paul|Rónán Hession",
@@ -1067,42 +1077,42 @@
  "Novecento|Alessandro Baricco": [
   "Popóm|Johanna Sebauer",
   "Über die See|Mariette Navarro",
-  "Man kann auch in die Höhe fallen|Joachim Meyerhoff"
+  "Der Mauersegler|Jasmin Schreiber"
  ],
  "Hitzewelle|Fabienne Maris": [
-  "Damals im Sommer|Florian Gottschick",
   "Geordnete Verhältnisse|Lana Lux",
+  "Damals im Sommer|Florian Gottschick",
   "Weltalltage|Paula Fürstenberg"
  ],
  "Die Einsamkeit der Primzahlen|Paolo Giordano": [
   "Verbrenn all meine Briefe|Alex Schulman",
   "Die Unvollkommenheit der Liebe|Elizabeth Strout",
-  "Bei euch ist es immer so unheimlich still|Alena Schröder"
+  "Beschreibung einer Krabbenwanderung|Karosh Taha"
  ],
  "An Liebe stirbst du nicht|Géraldine Dalban-Moreynas": [
   "Bevor wir uns vergessen|Éliette Abécassis",
   "Im Wasser sind wir schwerelos|Tomasz Jedrowski",
-  "Verbrenn all meine Briefe|Alex Schulman"
+  "Salz auf unserer Haut|Benoîte Groult"
  ],
  "Die Kriegerin|Helene Bukowski": [
   "Die Wut, die bleibt|Mareike Fallwickl",
   "Scham|Inès Bayard",
-  "Kukolka|Lana Lux"
+  "Vox|Christina Dalcher"
  ],
  "Auszeit|Hannah Lühmann": [
+  "Drei Wünsche|Laura Karasek",
   "Die Wut, die bleibt|Mareike Fallwickl",
-  "Die anhaltende Suche nach Glück|Géraldine Dalban-Moreynas",
-  "Drei Wünsche|Laura Karasek"
+  "Sonnenhang|Kathrin Weßling"
  ],
  "Eine Frau am Telefon|Carole Fives": [
   "Sonnenhang|Kathrin Weßling",
-  "Die Wut, die bleibt|Mareike Fallwickl",
-  "Bei euch ist es immer so unheimlich still|Alena Schröder"
+  "Die Frau, die nicht alterte|Grégoire Delacourt",
+  "Die Wut, die bleibt|Mareike Fallwickl"
  ],
  "Arbeit|Thorsten Nagelschmidt": [
   "Mein Jahr der Ruhe und Entspannung|Ottessa Moshfegh",
-  "Das Geräusch einer Schnecke beim Essen|Elisabeth Tova Bailey",
-  "Weltalltage|Paula Fürstenberg"
+  "Schlafes Bruder|Robert Schneider",
+  "Das Geräusch einer Schnecke beim Essen|Elisabeth Tova Bailey"
  ],
  "Bis ich wieder atmen konnte|Lorenzo Amurri": [
   "Schlafes Bruder|Robert Schneider",
@@ -1115,9 +1125,9 @@
   "Der Einsiedlersommer|Anne Sverdrup-Thygeson"
  ],
  "Dunkelgrün fast schwarz|Mareike Fallwickl": [
+  "Sieben Tage Sommer|Thommie Bayer",
   "Der Einsiedlersommer|Anne Sverdrup-Thygeson",
-  "Lempi, das heißt Liebe|Minna Rytisalo",
-  "Sieben Tage Sommer|Thommie Bayer"
+  "Lempi, das heißt Liebe|Minna Rytisalo"
  ],
  "Super, und dir?|Kathrin Weßling": [
   "Gym|Verena Keßler",
@@ -1125,7 +1135,7 @@
   "Die Perfektionen|Vincenzo Latronico"
  ],
  "Lempi, das heißt Liebe|Minna Rytisalo": [
-  "Dunkelgrün fast schwarz|Mareike Fallwickl",
+  "Haha Heartbreak|Olivia Kuderewski",
   "Salz auf unserer Haut|Benoîte Groult",
   "Buckeye|Patrick Ryan"
  ],
@@ -1142,12 +1152,12 @@
  "Haha Heartbreak|Olivia Kuderewski": [
   "Leonard und Paul|Rónán Hession",
   "1000 letzte Dates|Anna Dushime",
-  "Buckeye|Patrick Ryan"
+  "An Liebe stirbst du nicht|Géraldine Dalban-Moreynas"
  ],
  "Cindy liebt mich nicht|Juan Moreno & Jochen-Martin Gutsch": [
-  "Die Falle|Melanie Raabe",
   "Vox|Nicholson Baker",
-  "Familiensache|Claire Lynch"
+  "Die Falle|Melanie Raabe",
+  "Institut für gute Mütter|Jessamine Chan"
  ],
  "Fünf Viertelstunden bis zum Meer|Ernest van der Kwast": [
   "Die vier Jahreszeiten des Sommers|Grégoire Delacourt",

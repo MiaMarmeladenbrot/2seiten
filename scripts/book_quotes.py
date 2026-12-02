@@ -11,6 +11,8 @@ each quote still appears in its episode's description.
 """
 
 QUOTES: dict[str, str | None] = {
+    'Wackelkontakt|Wolf Haas': 'Ein Buch, in dem zwei Protagonisten Bücher übereinander lesen. Das klingt verwirrend, ist es auch, aber Wolf Haas hat aus dieser Idee einen richtig wilden Roman gemacht.',
+    'Drei Kameradinnen|Shida Bazyar': 'Shida Bazyar nimmt uns mit in die Welt von drei Frauen, deren Zusammenhalt, Solidarität und Widerstand durch einen großen Brand auf die Probe gestellt wird.',
     'Popóm|Johanna Sebauer': 'Kann es eine Person zwei Mal geben? Im Buch von Johanna Seebauer lautet die Antwort: ja. Ihr Protagonist lernt seinen Doppelgänger kennen und damit auch sich selbst auf eine neue Weise.',
     'Buckeye|Patrick Ryan': 'In "Buckeye" erfahren wir, wie ein Geheimnis zwei Familien im Laufe der Jahrzehnte miteinander verbindet. Und wir erleben, wie jede einzelne Figur mit ihren persönlichen Zweifeln kämpft.',
     'Sidekick|Sebastian Hotz': 'Ein Sidekick entführt den großen Fernsehstar. Das ist die Punchline im neuen Roman von Sebastian Hotz, in dem er sich mit einem Hauch von Übermut die Medienwelt vorknöpft.',

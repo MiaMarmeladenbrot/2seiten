@@ -11,10 +11,35 @@
       "Mona": "Mona Ameziane",
       "both": "von beiden gemeinsam empfohlen"
     },
-    "total_episodes": 115,
-    "total_books": 232
+    "total_episodes": 116,
+    "total_books": 234
   },
   "episodes": [
+    {
+      "guid": "/e90177ff8108cd029c4f93853904d577",
+      "title": "Feuer – über Funken, Flammen und verbrannte Erde",
+      "published": "2026-12-01T00:10:02+00:00",
+      "topic": "Feuer",
+      "page_url": "https://www1.wdr.de/mediathek/audio/wdr/zwei-seiten/audio-feuer-ueber-funken-flammen-und-verbrannte-erde-100.html",
+      "ard_url": "https://www.ardsounds.de/episode/urn:ard:episode:935c0ad6c2c26681/",
+      "audio_url": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/30/7adfd547-ef0e-4ec0-871f-31fac7302da8/7adfd547-ef0e-4ec0-871f-31fac7302da8_MP3-160.mp3",
+      "books": [
+        {
+          "title": "Wackelkontakt",
+          "author": "Wolf Haas",
+          "recommended_by": "Christine",
+          "role": "Hauptempfehlung",
+          "quote": "Ein Buch, in dem zwei Protagonisten Bücher übereinander lesen. Das klingt verwirrend, ist es auch, aber Wolf Haas hat aus dieser Idee einen richtig wilden Roman gemacht."
+        },
+        {
+          "title": "Drei Kameradinnen",
+          "author": "Shida Bazyar",
+          "recommended_by": "Mona",
+          "role": "Hauptempfehlung",
+          "quote": "Shida Bazyar nimmt uns mit in die Welt von drei Frauen, deren Zusammenhalt, Solidarität und Widerstand durch einen großen Brand auf die Probe gestellt wird."
+        }
+      ]
+    },
     {
       "guid": "/9002a88b2e14a715c0155e75b7f7e86e",
       "title": "Zweifel - übers Hadern, Schwanken und Zögern",
