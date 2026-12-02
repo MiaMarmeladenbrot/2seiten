@@ -107,30 +107,19 @@ async function main() {
   console.log(`Loading model ${MODEL} … (download on first run, cached afterwards)`);
   const extract = await pipeline('feature-extraction', MODEL, { dtype: 'q8' });
 
-  // Run through the model in small batches — mean-pooled + L2-normalized,
-  // so that cosine similarity is later just a dot product.
+  const embedAloneLikeABrowserQuery = async (text) =>
+    (await extract([text], { pooling: 'mean', normalize: true })).tolist()[0];
   const vectors = {};
   const likenessVectors = {};
-  const BATCH = 32;
-  for (let i = 0; i < items.length; i += BATCH) {
-    const batch = items.slice(i, i + BATCH);
-    const out = await extract(
-      batch.map((it) => it.text),
-      { pooling: 'mean', normalize: true },
+  for (const [i, it] of items.entries()) {
+    // round to 6 decimals → smaller JSON, quality stays the same
+    vectors[it.key] = (await embedAloneLikeABrowserQuery(it.text)).map(
+      (n) => Math.round(n * 1e6) / 1e6,
     );
-    const rows = out.tolist();
-    const likeness = (
-      await extract(
-        batch.map((it) => it.likenessText),
-        { pooling: 'mean', normalize: true },
-      )
-    ).tolist();
-    batch.forEach((it, j) => {
-      // round to 6 decimals → smaller JSON, quality stays the same
-      vectors[it.key] = rows[j].map((n) => Math.round(n * 1e6) / 1e6);
-      likenessVectors[it.key] = likeness[j];
-    });
-    console.log(`  ${Math.min(i + BATCH, items.length)}/${items.length}`);
+    likenessVectors[it.key] = await embedAloneLikeABrowserQuery(it.likenessText);
+    if ((i + 1) % 50 === 0 || i + 1 === items.length) {
+      console.log(`  ${i + 1}/${items.length}`);
+    }
   }
 
   const dim = Object.values(vectors)[0].length;
