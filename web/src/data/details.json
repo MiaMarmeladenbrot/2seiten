@@ -1548,10 +1548,10 @@
   "publisher_url": "https://www.diogenes.ch/leser/titel/marco-balzano/ich-bleibe-hier-9783257246100.html"
  },
  "All right. Good Night|Helgard Haug": {
-  "publisher": "Rowohlt E-Book",
+  "publisher": "Rowohlt",
   "place": "Hamburg",
   "year": "2023",
-  "pages": 160,
+  "pages": 155,
   "original_title": "",
   "translated_from": "",
   "translators": "",
@@ -2088,13 +2088,13 @@
   "publisher_url": "https://www.hanser-literaturverlage.de/buch/hannah-luehmann-auszeit-9783446261952-t-2821"
  },
  "Eine Frau am Telefon|Carole Fives": {
-  "publisher": "Lübbe Audio",
-  "place": "Köln",
+  "publisher": "Deuticke",
+  "place": "Wien",
   "year": "2018",
-  "pages": null,
-  "original_title": "",
-  "translated_from": "",
-  "translators": "",
+  "pages": 126,
+  "original_title": "Une femme au téléphone",
+  "translated_from": "Französischen",
+  "translators": "Anne Braun",
   "publisher_url": ""
  },
  "Arbeit|Thorsten Nagelschmidt": {

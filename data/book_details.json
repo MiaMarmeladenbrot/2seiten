@@ -4,7 +4,7 @@
     "endpoint": "https://services.dnb.de/sru/dnb",
     "note": "Klappentexte sind geschützte Verlagstexte — nur zum Bau des Suchindex verwenden, nicht anzeigen.",
     "total": 234,
-    "with_blurb": 202,
+    "with_blurb": 204,
     "with_keywords": 223,
     "with_isbn": 234
   },
@@ -12497,32 +12497,24 @@
       "publisher_url": "https://www.diogenes.ch/leser/katalog/a-z/all/9783257246100/buch"
     },
     "All right. Good Night|Helgard Haug": {
-      "dnb_title": "All right. Good night.",
-      "subtitle": "",
-      "isbn": "9783644018082",
+      "dnb_title": "All right - good night",
+      "subtitle": "Roman",
+      "isbn": "9783498003784",
       "isbn_candidates": [
+        "9783498003784",
         "9783644018082"
       ],
-      "blurb": "",
+      "blurb": "Als im März 2014 ein Flugzeug auf dem Weg von Kuala Lumpur nach Peking plötzlich vom Radar verschwindet, hat für Helgard Haug der Abschied vom Vater gerade begonnen. Sein Gedächtnis wird unzuverlässig, die Orientierung immer schwieriger, der ehedem wortmächtige Mann versinkt, er driftet ab – wie, ungefähr zur selben Zeit, die MH 370 mit 239 Passagieren an Bord im Meer. All right. Good night , soll der letzte Funkspruch des Piloten gelautet haben. Danach verliert sich die Spur. War es ein Unfall? Ein Anschlag oder Suizid? Das Flugzeug bleibt verschwunden, die Ursache des Absturzes ungeklärt. Die Vergesslichkeit des Vaters aber bekommt einen Namen: Demenz. Über einen Zeitraum von acht Jahren zeichnet Helgard Haug das Verschwinden, die Suche und das Ringen mit der Ungewissheit nach, verknüpft sie die eigene Erfahrung mit der Trauerarbeit der Hinterbliebenen des Unglücksflugs. Das Prosadebüt einer der prägendsten Stimmen des deutschsprachigen Theaters, ein Buch, das berührt und erhellt, wie persönlicher Verlust und das Leiden anderer zusammengehen.",
       "keywords": [
         "Familiengeschichte",
-        "zeitgenössische Literatur",
-        "Leben mit Demenz",
-        "deutsche Literatur",
-        "Bücher Neuerscheinungen 2023",
-        "Roman über Väter und Töchter",
-        "kurzer Roman",
-        "Hörspiel des Monats",
-        "Verlust Elternteil",
-        "Gegenwartliteratur",
-        "Stück des Jahres 2022",
-        "deutscher Roman",
         "Verlust",
-        "Arno Geiger",
-        "Daniel Wagner",
         "Trauer",
+        "Demenz",
         "MH 370",
         "Rimini Protokoll",
+        "Stück des Jahres 2022",
+        "Väter und Töchter",
+        "Hörspiel des Monats",
         "Theater Heute",
         "Würde",
         "Trauerbegleitung",
@@ -12530,25 +12522,63 @@
         "ambiguous loss",
         "Pauline Boss",
         "uneindeutiger Verlust",
-        "Demenz",
-        "Väter und Töchter"
+        "kurzer Roman",
+        "deutsche Literatur",
+        "zeitgenössische Literatur",
+        "Bücher Neuerscheinungen 2023",
+        "Leben mit Demenz",
+        "Roman über Väter und Töchter",
+        "Verlust Elternteil",
+        "Gegenwartliteratur",
+        "deutscher Roman",
+        "Arno Geiger",
+        "Daniel Wagner"
       ],
-      "thema": [],
+      "thema": [
+        {
+          "code": "FC",
+          "label": "Biografischer Roman / Autobiografischer Roman"
+        },
+        {
+          "code": "FBA",
+          "label": "Moderne und zeitgenössische Belletristik: allgemein und literarisch"
+        },
+        {
+          "code": "FXD",
+          "label": "Belletristik: Themen, Stoffe, Motive: Liebe und Beziehungen"
+        },
+        {
+          "code": "FXL",
+          "label": "Belletristik: Themen, Stoffe, Motive: Tod, Trauer, Verlust"
+        },
+        {
+          "code": "FXS",
+          "label": "Belletristik: Themen, Stoffe, Motive: Soziales"
+        },
+        {
+          "code": "3MRBF",
+          "label": "ca. 2010 bis ca. 2019"
+        },
+        {
+          "code": "3MRBH",
+          "label": "ca. 2020 bis ca. 2029"
+        }
+      ],
       "genre": [
         "Fiktionale Darstellung",
         "Erzählende Literatur: Gegenwartsliteratur ab 1945"
       ],
-      "publisher": "Rowohlt E-Book",
+      "publisher": "Rowohlt",
       "place": "Hamburg",
       "published_year": "2023",
-      "pages": 160,
+      "pages": 155,
       "original_title": "",
+      "original_language": "",
       "translators": [],
+      "publisher_url": "",
       "series": "",
       "record_count": 1,
-      "fetched_at": "2026-08-13",
-      "original_language": "",
-      "publisher_url": ""
+      "fetched_at": "2026-12-07"
     },
     "All das zu verlieren|Leila Slimani": {
       "dnb_title": "All das zu verlieren",
@@ -16741,28 +16771,28 @@
     },
     "Eine Frau am Telefon|Carole Fives": {
       "dnb_title": "Eine Frau am Telefon",
-      "subtitle": "",
-      "isbn": "9783838788432",
+      "subtitle": "Roman",
+      "isbn": "9783552063624",
       "isbn_candidates": [
+        "9783552063624",
         "9783838788432",
-        "9783552063709",
-        "9783552063624"
+        "9783552063709"
       ],
-      "blurb": "",
+      "blurb": "Charlène ist eine lebenslustige Frau, sie trinkt und raucht und trägt das Herz auf der Zunge. Sie ist Anfang sechzig, beide Kinder sind aus dem Haus, ein Ersatz für den verstorbenen Gatten ist leider noch nicht gefunden. Um dieses Problem zu besprechen, ruft die Mutter ihre Tochter an, und wir hören ihr dabei zu. Dating, Fernsehserien, der Hund ... Aber es geht auch um ernstere Dinge – die Leere etwa, die sie manchmal umgibt, oder ihre schwere Krankheit. Trotzdem bringen einen die Anrufe fast immer zum Lachen. Charlène ist selbstsüchtig, politisch unkorrekt, unhöflich, vorwurfsvoll und widersprüchlich. Dann wiederum ist sie besorgt, zärtlich, zerbrechlich. Unmöglich, ihr lange böse zu sein ...",
       "keywords": [
         "21. Jahrhundert",
-        "Frankreich",
-        "Humor",
-        "Mutter",
         "Dialog",
+        "Frankreich",
         "französisch",
         "Hörbuch",
+        "Humor",
         "Iris Berben",
         "komisch",
         "leichte Literatur",
         "lustig",
         "Mama",
         "Monolog",
+        "Mutter",
         "nervig",
         "telefonieren",
         "Tochter",
@@ -16795,20 +16825,22 @@
         }
       ],
       "genre": [
-        "Erzählende Literatur: Gegenwartsliteratur ab 1945",
-        "Fiktionale Darstellung"
+        "Fiktionale Darstellung",
+        "Erzählende Literatur: Gegenwartsliteratur ab 1945"
       ],
-      "publisher": "Lübbe Audio",
-      "place": "Köln",
+      "publisher": "Deuticke",
+      "place": "Wien",
       "published_year": "2018",
-      "pages": null,
-      "original_title": "",
-      "translators": [],
+      "pages": 126,
+      "original_title": "Une femme au téléphone",
+      "original_language": "fre",
+      "translators": [
+        "Braun, Anne"
+      ],
+      "publisher_url": "https://www.hanser-literaturverlage.de/9783552063624",
       "series": "",
       "record_count": 3,
-      "fetched_at": "2026-08-13",
-      "original_language": "",
-      "publisher_url": ""
+      "fetched_at": "2026-12-07"
     },
     "Arbeit|Thorsten Nagelschmidt": {
       "dnb_title": "Arbeit",
